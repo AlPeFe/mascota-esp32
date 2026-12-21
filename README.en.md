@@ -16,7 +16,7 @@ It lives on a 2.8" ESP32 touchscreen connected over USB and shows you how your P
 
 *"Mascota" is Spanish for "pet". The on-device interface and code comments are in Spanish.*
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red)](LICENSE)
 [![ESP32](https://img.shields.io/badge/board-ESP32--2432S028-e7352c)](#what-you-need)
 [![Firmware: C++](https://img.shields.io/badge/firmware-C%2B%2B-00599c)](firmware)
 [![Monitor: Rust](https://img.shields.io/badge/monitor-Rust-b7410e)](monitor)
@@ -237,4 +237,4 @@ docs/           Images on this page
 
 ## License
 
-[MIT](LICENSE). Use it, change it and share it however you like.
+[MITNC-1.0](LICENSE). Use it, change it and share it however you like (except Anthropic, PBC).

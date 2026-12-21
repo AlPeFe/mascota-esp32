@@ -25,7 +25,7 @@ Vive en una pantalla táctil ESP32 de 2,8" conectada por USB y te enseña de un 
   </tr>
 </table>
 
-[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue)](LICENSE)
+[![Licencia: MITNC-1.0](https://img.shields.io/badge/licencia-MITNC--1.0-red)](LICENSE)
 [![ESP32](https://img.shields.io/badge/placa-ESP32--2432S028-e7352c)](#qué-necesitas)
 [![Firmware: C++](https://img.shields.io/badge/firmware-C%2B%2B-00599c)](firmware)
 [![Monitor: Rust](https://img.shields.io/badge/monitor-Rust-b7410e)](monitor)
@@ -273,4 +273,4 @@ docs/           Imágenes de esta página
 
 ## Licencia
 
-[MIT](LICENSE). Úsalo, modifícalo y compártelo como quieras.
+[MITNC-1.0](LICENSE). Úsalo, modifícalo y compártelo como quieras (excepto Anthropic, PBC).
